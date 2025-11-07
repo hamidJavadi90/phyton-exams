@@ -1,0 +1,20 @@
+#دریافت عدد از کاربر
+day = int(input("day:"))
+
+#بررسی عدد و نمایش روزهای هفته
+if day == 0:
+    print("saturday")
+elif day == 1:
+    print("sunday")
+elif day == 2:
+    print("monday")
+elif day == 3:
+    print("tuesday")
+elif day == 4:
+    print("wednesday")
+elif day == 5:
+    print("thursday")
+elif day == 6:
+    print("friday")
+else:
+    print("error")
